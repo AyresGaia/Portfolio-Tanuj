@@ -1,0 +1,45 @@
+@media screen and (width<1000px) {
+    .nav .menu{
+        width: 0px;
+        visibility: hidden;
+        margin: 0;
+    }
+
+    .about {
+        display: inline;
+    }
+
+    .about .pic{
+        width: 100%;
+    }
+
+    .about .info{
+        width: 100%;
+        padding: 0;
+
+    }
+
+    .about .info p{
+        margin-right: 0;
+    }
+
+    .power{
+        display: inline;
+    }
+
+    .power .skillA{
+        width: 100%;
+    }
+
+    .power .skillB{
+        width: 100%;
+    }
+
+    .project .projects{
+        padding: 0 50px 0 50px;
+    }
+
+    .project .projects .project-card{
+        margin-bottom: 10px;
+    }
+}

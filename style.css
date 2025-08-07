@@ -1,0 +1,502 @@
+:root {
+  --primary: #658E9C;
+  --accent: #584D3D;
+  --highlight: #8EB8E5;
+  --dark: #010923;
+  --light: #F5DEB3;
+}
+
+/* * {
+  outline: 1px solid red;
+} */
+
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--dark);
+    color: var(--light);
+    font-family: cursive;
+    overflow-x: hidden;
+}
+
+h1{
+    font-size: 2rem;
+    margin: 0;
+}
+
+
+/* nav bar */
+.nav{
+    width: 100%;
+    height: 100px;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background: linear-gradient(0.25turn,#8000ff,#53d0ca); */
+    background-color: var(--accent);
+    position: fixed;
+    z-index: 10;
+    box-shadow: 0 0 20px rgba(1, 9, 35, 0.1);
+}
+
+.nav .title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    margin-left: 50px;
+}
+
+.nav .title img{
+    border: 2px solid black;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    visibility: hidden;
+}
+
+.nav .title h1{
+    font-size: 1.65rem;
+    margin: 20px;
+}
+
+.nav .menu{
+    margin-right: 50px;
+}
+
+.nav .menu ul{
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav .menu ul li{
+    list-style: none;
+    margin: 20px;
+    font-size: 1.25rem;
+}
+
+.nav .menu ul li a{
+    text-decoration: none;
+    color: var(--light);
+}
+
+
+.nav .menu ul li:hover{
+    color: var(--highlight);
+    text-shadow: 1px 1px 2px var(--primary);
+    cursor: pointer;
+}
+
+/* hero section */
+
+.hero{
+    color: var(--light);
+    background: linear-gradient(rgba(1, 9, 35, 0.7), rgba(1, 9, 35, 0.7)), 
+    url(logo/pexels-photo-577585.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 95vh;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.hero .content{
+}
+
+.hero .content h1{
+    text-align: center;
+}
+
+.hero .content h2{
+    text-align: center;
+}
+
+.hero .content h4{
+    text-align: center;
+    animation: up_down 1s ease-in-out infinite alternate-reverse both;
+}
+
+.hero .content h4 i{
+    font-size: 50px;
+    font-weight: bold;
+    color: hsla(39, 77%, 83%, 0.5);
+}
+
+@keyframes up_down {
+  0% {
+    transform: translateY(5px);
+  }
+  100% {
+    transform: translateY(-5px);
+  }
+}
+
+/* about */
+.about{
+    width: 100%;
+    margin-bottom: 20px;
+    /* background-color: aquamarine; */
+    display: flex;
+    padding: 100px 0 100px 0;
+}
+
+.about .pic{
+    display: flex;
+    width: 40%;
+    /* background-color: #8000ff; */
+    justify-content: center;
+    align-items: center;
+}
+
+.about .pic img{
+    width: 250px;
+    /* height: 250px; */
+    border-radius: 50%;
+    border: 2px solid black;
+}
+
+.about .info{
+    width: 60%;
+    padding: 20px;
+    padding-left: 50px;
+}
+
+.about .info p{
+    font-size: 1.25rem;
+    margin-right: 100px;
+    text-align: justify;
+}
+
+
+/* skill section */
+
+.power{
+    display: flex;
+    width: 100%;
+    height: 60vh;
+    /* background-color: #22ff00; */
+    background-color: var(--dark);
+}
+
+.power .skillA{
+    width: 50%;
+    height: 100%;
+    /* background-color: rgb(249, 4, 4); */
+    display: flex;
+    justify-content: center;
+    
+}
+
+.power .skillA .skillA-sub h1{
+    text-align: start;
+    
+}
+
+.power .skillA .skillA-sub p{
+    width: 400px;
+    text-align: justify;
+}
+
+.power .skillB{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.power .skillB .skillB-sub h1{
+    text-align: end;
+    
+}
+
+.power .skillB .skillB-sub p{
+    width: 400px;
+    text-align: justify;
+}
+
+
+/* Tools */
+.tools{
+    width: 100%;
+    margin-bottom: 20px;
+    /* background-color: forestgreen; */
+    background-color: var(--dark);
+    display: flex;
+    justify-content: center;
+}
+
+.tools .tool-alpha{
+    margin: 20px;
+    /* background-color: #8000ff; */
+    width: 85%;
+}
+
+.tools .tool-alpha h1{
+    margin-left: 50px;
+}
+
+.tools .tool-alpha .softwares{
+    display: flex;
+    flex-wrap: wrap;
+    /* background-color: aqua; */
+    /* justify-content: space-between; */
+    justify-content: start;
+    align-items: center;
+}
+
+.tools .tool-alpha .softwares .software-card{
+    width: 380px;
+    height: 200px;
+    /* background-color: hotpink; */
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.500);
+    border: 1px solid var(--primary);
+}
+
+.software-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0%;
+    height: 0%;
+    background-color: var(--primary); /* your fill color */
+    z-index: -1;
+    transition: height 0.4s ease,width 0.4s ease;
+}
+
+.software-card:hover::before {
+    height: 100%;
+    width: 100%;
+}
+
+
+.tools .tool-alpha .softwares .software-card .software-pic{
+    width: 30%;
+    height: 100%;
+    /* background-color: royalblue; */
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.tools .tool-alpha .softwares .software-card .software-pic img{
+    /* width: 100px; */
+    height: 100px;
+    /* border-radius: 50%; */
+    /* border: 5px solid var(--primary);
+    background-color: var(--light); */
+}
+
+.tools .tool-alpha .softwares .software-card .software-info{
+    width: 60%;
+    height: 100%;
+    /* background-color: yellowgreen; */
+    
+}
+
+
+
+/* project section */
+.project{
+    margin-bottom: 20px;
+    width: 100%;
+    /* background-color: orange; */
+    background-color: var(--accent);
+    padding: 100px 0 100px 0;
+
+}
+
+.project h1{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.project .projects{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 150px 0 150px;
+    flex-wrap: wrap;
+}
+
+.project .projects .project-card{
+    width: 230px;
+    /* background-color: pink; */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.500);
+    border: 1px solid var(--highlight);
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 0%;
+    width: 100%;
+    background-color: var(--primary); /* your fill color */
+    z-index: -1;
+    transition: height 0.4s ease,width 0.4s ease;
+}
+
+.project-card:hover::before {
+    height: 100%;
+}
+
+
+.project .projects .project-card img{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    display: none;
+}
+
+.project .projects .project-card h3{
+    font-size: 1.15rem;
+}
+
+/* contact */
+.contact{
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px 0 100px 0;
+
+}
+
+.contact .contact-alpha{
+    width: 80%;
+    height: 80%;
+    /* background-color: yellow; */
+}
+
+.contact .contact-alpha .contact-item{
+    width: 100%;
+    height: 100%;
+    /* background-color: yellowgreen; */
+    display: flex;
+}
+
+.contact .contact-alpha .contact-item .contact-me{
+    height: 100%;
+    width: 50%;
+    /* background-color: pink; */
+    display: flex;
+    align-items: center;
+}
+
+.contact .contact-alpha .contact-item .contact-me form{
+    width: 80%;
+    height: 80%;
+    /* background-color: violet; */
+}
+
+.contact .contact-alpha .contact-item .contact-me form p{
+    font-size: 1.5rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.contact .contact-alpha .contact-item .contact-me form input{
+    width: 100%;
+    height: 30px;
+    background-color: var(--light);
+    border: 5px solid var(--accent);
+    color: var(--primary);
+    border-radius: 50px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.contact .contact-alpha .contact-item .contact-me form textarea{
+    width: 100%;
+    height: 200px;
+    background-color: var(--light);
+    border: 5px solid var(--accent);
+    color: var(--primary);
+    border-radius: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.contact .contact-alpha .contact-item .contact-me form .button{
+    display: flex;
+    justify-content: end;
+    margin-top: 20px;
+}
+
+.contact .contact-alpha .contact-item .contact-me form .button button{
+    width: 150px;
+    height: 50px;
+    font-size: 1.25rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-family: cursive;
+    background-color: var(--light);
+    border: 5px solid var(--accent);
+    color: var(--accent);
+}
+
+
+.contact .contact-alpha .contact-item .contact-info{
+    width: 50%;
+    height: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+}
+
+.contact .contact-alpha .contact-item .contact-info .contact-info-alpha{
+    width: 100%;
+    /* background-color: rebeccapurple; */
+}
+
+.contact .contact-alpha .contact-item .contact-info .contact-info-alpha h2{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.contact .contact-alpha .contact-item .contact-info .contact-info-alpha h2 a{
+    text-decoration: none;
+    color: var(--light);
+}
+
+.contact .contact-alpha .contact-item .contact-info .contact-info-alpha h2 i{
+    margin-right: 10px;
+}
+
+.contact .contact-alpha .contact-item .contact-info .contact-info-alpha h2 a i{
+    margin-right: 10px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    height: 100px;
+    background-color: var(--accent);
+    align-items: center;
+}
